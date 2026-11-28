@@ -1,0 +1,12 @@
+# Vídeos e áudios são grandes demais para o Git: ficam só na máquina
+bruto/*
+trabalho/*
+final/*
+!*/.gitkeep
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+__pycache__/
